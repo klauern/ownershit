@@ -5,6 +5,9 @@ on:
     tags:
       - "*"
 
+env:
+  GOTOOLCHAIN: local
+
 jobs:
   goreleaser:
     runs-on: ubuntu-latest

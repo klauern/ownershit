@@ -1,6 +1,6 @@
 module github.com/klauern/ownershit
 
-go 1.25.10
+go 1.26.12
 
 require (
 	github.com/99designs/gqlgen v0.17.86
