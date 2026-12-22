@@ -8,7 +8,7 @@
 #
 # Requirements:
 #   - GITHUB_TOKEN environment variable must be set
-#   - Go 1.21+ must be installed
+#   - Go 1.26.12+ must be installed
 
 set -e
 
