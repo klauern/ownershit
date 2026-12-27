@@ -14,6 +14,8 @@ A comprehensive CLI tool for managing GitHub repository ownership, permissions, 
 
 ## Installation
 
+Building from source requires Go 1.26.12 or newer. Run `mise install` in the repository to install the Go and golangci-lint versions used by CI.
+
 ### Using Go Install
 
 ```bash

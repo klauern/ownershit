@@ -11,7 +11,7 @@ The E2E tests validate the complete functionality of ownershit by making actual 
 ### Required
 
 - **GitHub Token**: A valid GitHub personal access token or GitHub App token
-- **Go**: Go 1.19+ installed
+- **Go**: Go 1.26.12+ installed
 - **Repository Access**: Access to a GitHub organization and repository for testing
 
 ### Recommended

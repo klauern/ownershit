@@ -29,7 +29,7 @@ Generates an ownershit configuration file from all repositories owned by a GitHu
   export GITHUB_TOKEN=ghp_your_token_here
   ```
 
-- **Go 1.21+**: Required to run the script
+- **Go 1.26.12+**: Required to run the script
 
 ### What it does
 

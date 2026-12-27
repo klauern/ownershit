@@ -17,7 +17,7 @@ Instead of manually creating a configuration file, you can use the provided scri
      - `repo` - Full repository access
      - `read:org` - Read organization data (if applicable)
 
-2. **Go 1.21+** installed on your system
+2. **Go 1.26.12+** installed on your system
 
 ## Step-by-Step Guide
 
